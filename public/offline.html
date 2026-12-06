@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koneksi Terputus - SY Handmade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #F7FBFE;
+            color: #243447;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #DCEBF5;
+            border-radius: 16px;
+            padding: 40px 24px;
+            max-width: 440px;
+            box-shadow: 0 10px 25px rgba(23, 104, 181, 0.08);
+        }
+        .logo {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            color: #123B78;
+            font-size: 22px;
+            margin: 0 0 10px;
+        }
+        p {
+            color: #64748B;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0 0 24px;
+        }
+        .btn {
+            display: inline-block;
+            background: #1768B5;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        .btn:hover {
+            background: #123B78;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="/images/logo.png" alt="SY Handmade" class="logo">
+        <h1>Anda Sedang Offline</h1>
+        <p>Koneksi internet Anda tampaknya sedang terputus. Pastikan perangkat Anda terhubung ke jaringan internet untuk melihat katalog terbaru dan melakukan pemesanan.</p>
+        <a href="/" class="btn" onclick="window.location.reload(); return false;">Coba Muat Ulang</a>
+    </div>
+</body>
+</html>
+

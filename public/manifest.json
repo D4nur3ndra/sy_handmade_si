@@ -1,0 +1,22 @@
+{
+  "name": "SY Handmade & Snack Catering",
+  "short_name": "SY Handmade",
+  "description": "Platform bisnis kerajinan rajutan handmade dan snack catering Bu Endang",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7FBFE",
+  "theme_color": "#1768B5",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
